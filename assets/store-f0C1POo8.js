@@ -1,0 +1,1 @@
+import{d as e,o as t}from"./index-DTS6BX1r.js";var n=e(),r=()=>(0,n.jsx)(t,{});export{r as component};
